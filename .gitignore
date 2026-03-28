@@ -1,0 +1,42 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Large Audio / Data Files (Do not track massive binary files)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+data/raw/
+data/processed/
+
+# Model Checkpoints and Outputs
+outputs/
+*.log
+
+# IDE & Notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary generation files
+convert.py
+*.pdf
+
+__pycache__/
+*.pyc
+.env
+outputs/
+data/processed/
+data/chunks/
+*.wav
+*.mp3
